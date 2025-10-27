@@ -1,70 +1,16 @@
-# Getting Started with Create React App
+<h1>Автор: Есенина Варвара<h1>
+<p>Это нежный, душевный и визуально изысканный генератор любовных признаний, созданный как цифровая открытка для близкого человека.<p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<ul>💖 Основная идея</ul>
+<p>«Как сказать “Я люблю тебя”, не говоря этого напрямую»
+Сайт помогает выразить самые тёплые чувства через поэтичные, искренние фразы, которые звучат как признания души. Это не просто комплименты — это слова любви в мягкой, ненавязчивой форме. </p>
 
-## Available Scripts
+<ul>💕 Функциональность</ul>
+<h3>Генератор признаний.</h3>
+<li>Каждое нажатие на «Новое признание» дарит новую фразу из душевного списка:</li>
+<ul>«Ты — мой соулмейт!»</ul>
+<ul>«Я хочу состариться с тобой!»</ul>
+<ul>«Ты даже не представляешь, как много значишь для меня!» </ul>
 
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<h2>🌟 Философия проекта</h2>
+<p>«Любовь — в деталях. Иногда достаточно одной фразы, чтобы напомнить человеку, как он важен».Этот генератор — не просто инструмент, а маленькое волшебство, которое дарит улыбку за 5 секунд. </p>
